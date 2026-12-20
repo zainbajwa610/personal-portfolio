@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainab Fatima | Software Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Your Name, a Computer Science student building web applications." />
+
+  <!-- Fonts (optional): the site falls back to Georgia / system fonts if these can't load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo">Zainab Fatima</a>
+
+      <!-- Hamburger button (mobile only) -->
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#journey" class="nav__link">Journey</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HOME ========== -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+
+        <div class="hero__main">
+          <p class="hero__welcome">Welcome to my portfolio</p>
+          <h1 class="hero__title"><span class="hero__hi">Hi, I'm</span> Zainab Fatima</h1>
+
+          <!-- The typing effect writes into #typed (see script.js) -->
+          <p class="hero__typing">I build <span class="typed" id="typed">web applications</span><span class="caret" aria-hidden="true"></span></p>
+
+          <p class="hero__intro">
+            I'm a Software Engineering student who likes turning ideas into working
+            software, from the page you see to the database behind it.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">See my projects</a>
+            <a href="#contact" class="btn btn--outline">Get in touch</a>
+          </div>
+        </div>
+
+        <aside class="hero__panel">
+          <h2 class="hero__panel-title">Right now</h2>
+          <dl class="facts">
+            <div><dt>Studying</dt><dd>Software Engineering</dd></div>
+            <div><dt>Building with</dt><dd>PHP, MySQL and Django</dd></div>
+            <div><dt>Looking for</dt><dd>Internships and projects</dd></div>
+          </dl>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">01</span> About me</h2>
+
+        <div class="about">
+          <p class="about__lead">
+            I like understanding how things work, then using that to build
+            something people can actually use.
+          </p>
+
+          <div class="about__body">
+            <p>
+              I'm a Software Engineering student with a strong interest in software
+              and web development. I enjoy the full journey of a feature: sketching
+              the idea, writing the code, and testing it until it feels right.
+            </p>
+            <p>
+              I've built web applications with PHP, MySQL, and Django, and I
+              practise problem solving in C++ and Python. I'm looking for
+              opportunities to learn from a team and contribute to real work.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section section--tint" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">02</span> Skills</h2>
+
+        <div class="skills">
+          <div class="skills__group">
+            <h3>Web development</h3>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3>Programming</h3>
+            <ul>
+              <li>C++</li>
+              <li>Python</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3>Databases</h3>
+            <ul>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LEARNING JOURNEY ========== -->
+    <section class="section" id="journey">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">03</span> Learning journey</h2>
+
+        <!-- Edit these steps to match your own path -->
+        <ol class="timeline">
+          <li>
+            <h3>Foundations</h3>
+            <p>Learned HTML and CSS and built my first web pages.</p>
+          </li>
+          <li>
+            <h3>Interactivity</h3>
+            <p>Added JavaScript to make pages respond to users.</p>
+          </li>
+          <li>
+            <h3>Problem solving</h3>
+            <p>Practised logic and data structures in C++ and Python.</p>
+          </li>
+          <li>
+            <h3>Data</h3>
+            <p>Built the Student Portal with PHP and MySQL.</p>
+          </li>
+          <li>
+            <h3>Frameworks</h3>
+            <p>Created Connectly with Django and keep learning more.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section section--tint" id="projects">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">04</span> Projects</h2>
+
+        <div class="projects">
+
+          <article class="project project--lead">
+            <h3 class="project__title">Student Portal</h3>
+            <p class="project__text">
+              A web portal where students log in and view their information, with
+              everything stored in a MySQL database. I built it to practise
+              server-side logic, forms, and database design.
+            </p>
+            <ul class="tags">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <!-- Replace # with your repository link -->
+            <a href="#" class="project__link" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <article class="project project--side">
+            <h3 class="project__title">Connectly Web Application</h3>
+            <p class="project__text">
+              A Django application about connecting people. It covers user
+              accounts, templates, models, and views.
+            </p>
+            <ul class="tags">
+              <li>Django</li>
+              <li>Python</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <!-- Replace # with your repository link -->
+            <a href="#" class="project__link" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section--dark" id="contact">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">05</span> Contact</h2>
+
+        <div class="contact">
+          <p class="contact__lead">Let's build something together.</p>
+
+          <ul class="contact__list">
+            <!-- Replace these placeholders with your own details -->
+            
+            <li>
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/zainab-fatima-724715329/"
+   target="_blank" rel="noopener">
+   linkedin.com/in/zainab-fatima-724715329/
+</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Zainab Fatima</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
